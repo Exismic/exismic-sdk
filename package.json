@@ -1,0 +1,40 @@
+{
+  "name": "@exismic/sdk",
+  "version": "0.1.2",
+  "description": "TypeScript client for the Exismic API",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  },
+  "license": "MIT",
+  "homepage": "https://exismic.com/developer/docs",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Exismic/exismic-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Exismic/exismic-sdk/issues"
+  }
+}
